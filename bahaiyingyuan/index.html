@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八海影院_沉浸式巨幕放映空间_城市夜间观影新地标</title>
+<meta name="description" content="八海影院是城市沉浸式观影空间，提供激光巨幕厅、杜比全景声、VIP私享影厅与主题片单，覆盖购票指南、影厅参数、会员权益与最新排片资讯。">
+<meta name="keywords" content="八海影院,巨幕影厅,杜比全景声,VIP影厅,观影指南,影院排片,会员权益">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.bahai-cinema.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="八海影院_沉浸式巨幕放映空间_城市夜间观影新地标">
+<meta property="og:description" content="八海影院以激光巨幕、杜比全景声与主题影厅为核心，提供专业排片、会员服务与夜间观影体验。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"八海影院",
+  "description":"八海影院是提供激光巨幕、杜比全景声与VIP私享影厅的城市观影空间。",
+  "url":"https://www.bahai-cinema.example/",
+  "telephone":"+86-400-800-8821",
+  "address":{"@type":"PostalAddress","streetAddress":"滨海大道88号海悦广场5层","addressLocality":"海滨市","addressRegion":"滨海区","postalCode":"266000","addressCountry":"CN"},
+  "openingHours":"Mo-Su 10:00-02:00",
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"激光巨幕厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"杜比全景声","value":true},
+    {"@type":"LocationFeatureSpecification","name":"VIP私享影厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Reald 3D影院系统","value":true}
+  ],
+  "priceRange":"¥¥",
+  "sameAs":["https://weibo.com/bahai-cinema","https://www.douyin.com/bahai-cinema"],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"12680","bestRating":"5"}
+}
+</script>
+<style>
+:root{
+  --brand:#12525c;
+  --brand-2:#0c8a95;
+  --brand-soft:#e6f2f3;
+  --accent:#e8a13a;
+  --ink:#16232a;
+  --ink-2:#41535c;
+  --line:#d3e0e2;
+  --bg:#f4f8f9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,82,92,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:clamp(.95rem,.5rem + .6vw,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,1rem + 1.4vw,2rem)}
+h3{font-size:clamp(1.08rem,.9rem + .6vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(244,248,249,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.22rem;font-weight:800;color:var(--brand);letter-spacing:1px}
+.logo:hover{text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;letter-spacing:0}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid var(--brand);background:#fff;color:var(--brand);border-radius:10px;
+  padding:.42rem .75rem;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:active{background:var(--brand-soft)}
+.nav{display:none;width:100%;flex-direction:column;gap:.1rem;padding:.5rem 0 1rem;border-top:1px solid var(--line);margin-top:.5rem}
+.nav.open{display:flex}
+.nav a{padding:.55rem .2rem;color:var(--ink-2);font-weight:600;border-radius:8px}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);background:var(--brand-soft);text-decoration:none}
+.nav .cta{margin-top:.4rem;text-align:center;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:10px}
+.nav .cta:hover{background:#0d4149;color:#fff}
+
+@media (min-width:900px){
+  .nav{display:flex;flex-direction:row;width:auto;margin-left:auto;border:0;padding:0;gap:.15rem;align-items:center;background:none}
+  .nav-toggle{display:none}
+  .nav a{padding:.45rem .8rem}
+  .nav .cta{margin:0 0 0 .5rem;padding:.5rem 1.1rem}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b3b43 0%,#12525c 45%,#0c8a95 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(232,161,58,.34),transparent 55%),
+             radial-gradient(circle at 12% 85%,rgba(12,138,149,.55),transparent 60%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;gap:1.6rem;padding:clamp(2.2rem,6vw,4.6rem) 0}
+.hero h1{font-size:clamp(1.75rem,1.1rem + 3vw,3rem);margin-bottom:.5em}
+.hero .kicker{display:inline-block;font-size:.8rem;letter-spacing:2px;padding:.25rem .7rem;border:1px solid rgba(255,255,255,.5);border-radius:99px;margin-bottom:1rem}
+.hero p{color:#e2f3f5;max-width:46em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;cursor:pointer;border:1px solid transparent;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#24180a;box-shadow:0 8px 20px rgba(232,161,58,.35)}
+.btn-primary:hover{background:#f0b04f}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.8rem}
+.fact{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:.8rem 1rem}
+.fact strong{display:block;font-size:1.5rem;color:#ffd493;line-height:1.2}
+.fact span{font-size:.82rem;color:#d7ecef}
+@media (min-width:768px){
+  .hero-inner{grid-template-columns:1.15fr .85fr;align-items:center}
+  .hero-facts{grid-template-columns:repeat(2,1fr);margin-top:0}
+  .hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 24px 55px rgba(0,0,0,.35)}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:52em;margin-bottom:2rem}
+.sec-head .eyebrow{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:2px}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* hall cards */
+.grid{display:grid;gap:1.3rem}
+@media (min-width:640px){.grid.cols-2{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:960px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#9dc6cb}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);background:var(--brand-soft);padding:.15rem .55rem;border-radius:99px;margin-bottom:.55rem}
+.card h3{margin-bottom:.4em;font-size:1.05rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:.8em}
+.spec{list-style:none;padding:0;margin:0 0 .9rem;font-size:.86rem;color:var(--ink-2)}
+.spec li{display:flex;gap:.5rem;padding:.18rem 0;border-bottom:1px dashed var(--line)}
+.spec li:last-child{border-bottom:0}
+.spec b{color:var(--brand);min-width:4.6em;font-weight:700}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+
+/* like button */
+.like{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:99px;padding:.3rem .72rem;font-size:.84rem;font-weight:700;cursor:pointer;transition:.2s
+}
+.like:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like[aria-pressed="true"]{background:#fdeee8;border-color:#e2794f;color:#b8492a}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.5rem}
+.search-field{position:relative;flex:1 1 240px}
+.search-field input{
+  width:100%;padding:.62rem .9rem .62rem 2.3rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.95rem;background:#fff;color:var(--ink);font-family:inherit
+}
+.search-field input:focus{border-color:var(--brand-2);outline:2px solid rgba(12,138,149,.22);outline-offset:0}
+.search-field::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--brand-2);font-size:1.15rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:99px;
+  padding:.36rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+.no-result{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;color:var(--ink-2);text-align:center}
+.no-result.show{display:block}
+
+/* news list */
+.news{display:grid;gap:1rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem 1.2rem;transition:.22s}
+.news-item:hover{box-shadow:var(--shadow);border-color:#9dc6cb}
+.news-meta{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+.news-item h3{margin:.3rem 0 .4em;font-size:1.02rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;margin-bottom:.7rem;transition:.2s}
+.faq details[open]{border-color:#9dc6cb;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;padding:.75rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-size:1.25rem;font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 .9em;color:var(--ink-2);font-size:.92rem}
+
+/* stats / split */
+.split{display:grid;gap:1.8rem;align-items:center}
+@media (min-width:900px){.split{grid-template-columns:1fr 1fr}}
+.figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* guide list */
+.steps{counter-reset:s;display:grid;gap:1rem}
+@media (min-width:768px){.steps{grid-template-columns:repeat(2,1fr)}}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem 1.1rem 3.4rem;position:relative;transition:.2s}
+.step:hover{border-color:#9dc6cb;box-shadow:var(--shadow)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:1.05rem;top:1.05rem;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.88rem}
+.step h3{font-size:1rem;margin-bottom:.3em}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* promo strip */
+.promo{background:linear-gradient(120deg,#103f47,#0c8a95);color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;gap:1.2rem}
+@media (min-width:820px){.promo{grid-template-columns:1.3fr .7fr;align-items:center}}
+.promo h2{color:#fff}
+.promo p{color:#dbf0f2;margin-bottom:0}
+.promo-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* footer */
+.site-footer{background:#0e2f35;color:#c6dde0;padding:2.6rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;gap:1.6rem}
+@media (min-width:768px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7em}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.35rem}
+.site-footer a{color:#a9cdd2}
+.site-footer a:hover{color:#fff}
+.social{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap}
+.social button{
+  border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);color:#d7ecef;
+  border-radius:10px;padding:.36rem .7rem;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.2s
+}
+.social button:hover{background:rgba(255,255,255,.18);color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:#123b42;color:#fff;padding:.7rem 1.15rem;border-radius:11px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.3s;z-index:80;max-width:88vw;text-align:center
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;font-weight:700;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:70
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+dialog{
+  border:0;border-radius:16px;padding:0;max-width:min(520px,92vw);width:100%;
+  box-shadow:0 28px 70px rgba(0,0,0,.3);color:var(--ink);background:#fff
+}
+dialog::backdrop{background:rgba(8,32,37,.55)}
+.dlg-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.2rem;border-bottom:1px solid var(--line)}
+.dlg-head h3{margin:0;font-size:1.05rem}
+.dlg-close{border:0;background:transparent;font-size:1.35rem;line-height:1;cursor:pointer;color:var(--ink-2);padding:.2rem .4rem;border-radius:8px}
+.dlg-close:hover{background:var(--brand-soft);color:var(--brand)}
+.dlg-body{padding:1.15rem 1.2rem 1.3rem;font-size:.93rem;color:var(--ink-2)}
+.dlg-body p:last-child{margin-bottom:0}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="#top" aria-label="八海影院首页">
+        <span class="logo-mark" aria-hidden="true">八海</span>
+        <span>八海影院</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="#halls">影厅空间</a>
+        <a href="#business">主题放映</a>
+        <a href="#guide">观影指南</a>
+        <a href="#news">影院资讯</a>
+        <a href="#faq">常见问题</a>
+        <a class="cta" href="#tickets">在线购票</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div>
+          <span class="kicker">城市夜间观影 · 沉浸式声音影像空间</span>
+          <h1 id="heroTitle">八海影院：把一场电影，做成一次完整的沉浸体验</h1>
+          <p>八海影院以激光巨幕厅、杜比全景声厅与VIP私享影厅为核心，配备4K激光放映、高帧率座椅与全天候新风系统。影院位于滨海大道海悦广场五层，营业至凌晨两点，为通勤族、影迷与深夜场观众提供稳定的放映品质与细致的服务。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tickets">查看放映与购票</a>
+            <a class="btn btn-ghost" href="#halls">了解影厅配置</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" width="1000" height="667" alt="八海影院巨幕厅内的放映银幕与阶梯座椅" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="hero-facts" style="padding-bottom:clamp(1.6rem,4vw,2.6rem)">
+        <div class="fact"><strong>9</strong><span>个独立影厅，含1个激光巨幕厅</span></div>
+        <div class="fact"><strong>1480</strong><span>个座位，间距均在96厘米以上</span></div>
+        <div class="fact"><strong>4K</strong><span>激光放映机，亮度提升约30%</span></div>
+        <div class="fact"><strong>02:00</strong><span>每晚末场的停止入场时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="halls" class="alt" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影厅空间</span>
+        <h2 id="hallsTitle">八海影院影厅配置：从巨幕到私享，总有一间适合你</h2>
+        <p>同一部影片在不同影厅呈现出的画面张力、声音定位与舒适度差别很大。八海影院按银幕规格、声音系统与座位数量划分影厅，让观众可以根据片型、同行人数和预算做出匹配的选择。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="影厅筛选">
+        <div class="search-field">
+          <input type="search" id="hallSearch" placeholder="搜索影厅名称或关键词，例如 巨幕、全景声" aria-label="搜索影厅或放映主题">
+        </div>
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="巨幕" aria-pressed="false">巨幕</button>
+        <button class="chip" data-filter="全景声" aria-pressed="false">全景声</button>
+        <button class="chip" data-filter="VIP" aria-pressed="false">VIP</button>
+        <button class="chip" data-filter="3D" aria-pressed="false">3D</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+      <div class="grid cols-3" id="hallGrid">
+
+        <article class="card" data-tags="巨幕 4K 激光">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="八海影院一号激光巨幕厅的超宽银幕画面" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <span class="tag">一号激光巨幕厅</span>
+            <h3>24米超宽银幕，画面细节铺满视野</h3>
+            <p>采用4K激光放映机与高增益金属幕，银幕宽度达到24米，适合动作片、科幻片与纪录片等强画面类型。厅内共312座，前后排高差经过重新计算，减少前排遮挡。</p>
+            <ul class="spec">
+              <li><b>座位数</b><span>312座</span></li>
+              <li><b>银幕</b><span>24米超宽激光幕</span></li>
+              <li><b>声音</b><span>7.1声道数字环绕</span></li>
+            </ul>
+            <div class="card-foot">
+              <span style="font-size:.86rem;color:var(--ink-2)">今日 5 场 · 19:40 主推</span>
+              <button class="like" type="button" aria-pressed="false" data-count="418">♥ <span>418</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="全景声 杜比 4K">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="八海影院二号杜比全景声厅内的环绕扬声器布置" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <span class="tag">二号杜比全景声厅</span>
+            <h3>64只扬声器，声音从头顶与侧墙同时抵达</h3>
+            <p>全景声系统在水平面与天花层同步布置扬声器，雨声、爆炸声与对白层次清晰。厅内采用低反射吸音墙面，混响时间控制在0.4秒区间，适合音乐电影与悬疑片。</p>
+            <ul class="spec">
+              <li><b>座位数</b><span>196座</span></li>
+              <li><b>声音</b><span>杜比全景声64声道</span></li>
+              <li><b>银幕</b><span>18米高亮数字幕</span></li>
+            </ul>
+            <div class="card-foot">
+              <span style="font-size:.86rem;color:var(--ink-2)">今日 6 场 · 21:10 主推</span>
+              <button class="like" type="button" aria-pressed="false" data-count="356">♥ <span>356</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="VIP 私享 包场">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="八海影院VIP私享影厅的沙发座位与小桌台" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <span class="tag">VIP私享影厅</span>
+            <h3>22座沙发影厅，可做小型生日与纪念场</h3>
+            <p>座位采用可调节电动沙发，配独立小桌台与降噪耳机租借服务。支持生日字幕定制、纪念日短片插播与小型包场，适合家庭聚会与朋友观影组合。</p>
+            <ul class="spec">
+              <li><b>座位数</b><span>22座</span></li>
+              <li><b>服务</b><span>专人点单与入场引导</span></li>
+              <li><b>场次</b><span>每日4场，可预约包场</span></li>
+            </ul>
+            <div class="card-foot">
+              <span style="font-size:.86rem;color:var(--ink-2)">包场起订 ¥1280</span>
+              <button class="like" type="button" aria-pressed="false" data-count="291">♥ <span>291</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="3D 亲子 家庭">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1585647347384-2593bc35786b?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="八海影院三号亲子厅的柔光座椅与扶手小桌板" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <span class="tag">三号亲子友好厅</span>
+            <h3>专为儿童设计的低亮度3D与加厚靠背</h3>
+            <p>亲子厅提供儿童3D眼镜消毒柜、加高坐垫、扶手夜灯与玩具收纳区。放映时采用更适合儿童的平均亮度设置，避免3D画面的视觉疲劳，适合周末家庭观影。</p>
+            <ul class="spec">
+              <li><b>座位数</b><span>164座</span></li>
+              <li><b>类型</b><span>3D / 2D 双制式</span></li>
+              <li><b>配套</b><span>加高坐垫与儿童眼镜</span></li>
+            </ul>
+            <div class="card-foot">
+              <span style="font-size:.86rem;color:var(--ink-2)">周末加开 3 场</span>
+              <button class="like" type="button" aria-pressed="false" data-count="247">♥ <span>247</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="巨幕 经典 复映">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="八海影院四号经典复映厅的复古风格放映座位区" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <span class="tag">四号经典复映厅</span>
+            <h3>老片重映专用厅，保留胶片颗粒质感</h3>
+            <p>该厅定期放映经典影片修复版，放映参数经过单独调校，保留原有颗粒与色调。每月最后一个周日晚设映后札记环节，观众可在厅外留言板记录观后感。</p>
+            <ul class="spec">
+              <li><b>座位数</b><span>138座</span></li>
+              <li><b>类型</b><span>2D经典复映</span></li>
+              <li><b>场次</b><span>每周五六日 19:30</span></li>
+            </ul>
+            <div class="card-foot">
+              <span style="font-size:.86rem;color:var(--ink-2)">本月主题：修复版新片</span>
+              <button class="like" type="button" aria-pressed="false" data-count="203">♥ <span>203</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="全景声 深夜 小厅">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1596727147705-61a532a659bd?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="八海影院五号深夜厅的暗色调走廊与小型银幕" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <span class="tag">五号深夜厅</span>
+            <h3>营业到凌晨两点的小型厅，留给夜归影迷</h3>
+            <p>深夜厅主打22:30之后的场次，厅内照度更柔和，出入口设静音缓冲通道，减少迟到观众对放映的干扰。常排悬疑、惊悚与艺术电影，配合深夜套餐座位。 </p>
+            <ul class="spec">
+              <li><b>座位数</b><span>96座</span></li>
+              <li><b>场次</b><span>22:30 起，末场见排片</span></li>
+              <li><b>配套</b><span>深夜轻食与热饮</span></li>
+            </ul>
+            <div class="card-foot">
+              <span style="font-size:.86rem;color:var(--ink-2)">深夜场票价 ¥45 起</span>
+              <button class="like" type="button" aria-pressed="false" data-count="175">♥ <span>175</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的八海影院影厅，请尝试更换关键词，例如「巨幕」「全景声」或「VIP」。</div>
+    </div>
+  </section>
+
+  <section id="business" aria-labelledby="bizTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">主题放映</span>
+          <h2 id="bizTitle">八海影院主题放映季：把排片排成一条观影线索</h2>
+          <p>八海影院的排片不止于热门新片。我们按导演、地区、类型与季节组织主题放映季，把散落的影片串成一条可以顺着看的线索，让观众在短时间内获得更完整的观影体验。</p>
+          <p>每季主题都会同步更新在影院大厅的排片板上，并配有一本简短的现场导览手册。手册包括片单顺序、推荐场次与映后交流时间，观众可以在售票台旁免费取阅。</p>
+          <div class="stat-row">
+            <div class="stat"><b>12</b><span>每季主题放映影片数量</span></div>
+            <div class="stat"><b>4</b><span>每周映后交流场次</span></div>
+            <div class="stat"><b>68%</b><span>会员复看同一主题影片比例</span></div>
+            <div class="stat"><b>30天</b><span>单季主题持续周期</span></div>
+          </div>
+        </div>
+        <div class="figure">
+          <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=900&q=70" width="900" height="618" alt="八海影院大厅内的主题放映排片板与观众取阅的导览手册" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <div class="grid cols-3" style="margin-top:2.2rem">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="八海影院冬季主题放映季的灯光装置与入场通道" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <span class="tag">当季主题</span>
+            <h3>「冬夜长镜头」当代作者电影季</h3>
+            <p>以长镜头与固定机位为主要特征的十二部影片，按时间线排列，配映后二十至三十分钟的现场交流，帮助观众建立对镜头语言的直观感受。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="八海影院与观众共同参与的映后交流活动现场" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <span class="tag">映后交流</span>
+            <h3>每周四晚，散场后的十分钟</h3>
+            <p>在巨幕厅前区留出三十个座位作为交流区，主持人围绕画面与声音提出三个问题，观众可自由举手发言，交流内容整理后张贴在厅外墙面。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="八海影院为会员准备的夜间观影套餐与热饮" loading="lazy" decoding="async"></div>
+          <div class="card-body">
+            <span class="tag">夜间套餐</span>
+            <h3>深夜场轻食与热饮组合</h3>
+            <p>22:30后入场的观众可在吧台选择轻食与无糖热饮组合，餐品可带入影厅，采用静音包装设计，避免翻动纸袋影响他人观影。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guideTitle">第一次来八海影院？这六个步骤让流程更顺</h2>
+        <p>从选厅、购票到入场与散场，把八海影院的动线提前了解清楚，可以节省不少等待时间，也能挑到更合适的座位与场次。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>按片型选影厅</h3>
+          <p>动作与科幻优先一号激光巨幕厅；音乐与悬疑优先二号杜比全景声厅；带儿童同行优先三号亲子厅，座位高度和眼镜尺寸都做了适配。</p>
+        </div>
+        <div class="step">
+          <h3>选座避开最佳观影区拥挤</h3>
+          <p>巨幕厅推荐第9至12排中间区域，全景声厅推荐第7至10排。VIP厅每排仅四座，前后间距达到1.4米，观感更松弛。</p>
+        </div>
+        <div class="step">
+          <h3>提前二十分钟到大厅</h3>
+          <p>八海影院开映前十五分钟开始检票，迟到观众需等待入场通道开放。节假日建议提前二十五分钟到达，取票与取餐可同时进行。</p>
+        </div>
+        <div class="step">
+          <h3>会员卡与电子券一起用</h3>
+          <p>会员购票可叠加电子券，结算时自动计算优惠。新会员注册即可领取一张全景声厅立减券与两张爆米花小份兑换券。</p>
+        </div>
+        <div class="step">
+          <h3>停车与夜间交通</h3>
+          <p>海悦广场地下B2、B3层提供观影停车优惠，凭票根两小时内减免。末场散场后可从前厅东侧出口直达地面公交站与夜间班车点。</p>
+        </div>
+        <div class="step">
+          <h3>包场与活动预约</h3>
+          <p>VIP私享影厅支持生日、纪念日与小型团建包场，需提前三个工作日预约。包场方案包含影片选择、字幕定制与饮品配置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tickets" aria-labelledby="ticketsTitle">
+    <div class="wrap">
+      <div class="promo">
+        <div>
+          <span class="eyebrow" style="color:#ffd493">购票与会员</span>
+          <h2 id="ticketsTitle">八海影院会员体系：看得越多，细节越顺</h2>
+          <p>开通会员后，购票享受固定折扣，热门场次可提前两小时选座，生日当月另有赠饮。会员积分可用于兑换主题放映季限定票根与周边，积分有效期与消费同步记录，在影院售票台或线上账户均可查询。</p>
+        </div>
+        <div class="promo-actions">
+          <a class="btn btn-primary" href="#faq">了解会员细则</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影院资讯</span>
+        <h2 id="newsTitle">八海影院近期动态与放映调整</h2>
+        <p>设备维护、排片调整、主题放映与新会员权益都会在此更新，建议在出行前查看一次最新公告。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="资讯标签筛选">
+        <button class="chip" data-news="all" aria-pressed="true">全部资讯</button>
+        <button class="chip" data-news="设备" aria-pressed="false">设备维护</button>
+        <button class="chip" data-news="排片" aria-pressed="false">排片调整</button>
+        <button class="chip" data-news="会员" aria-pressed="false">会员权益</button>
+        <button class="chip" data-news="活动" aria-pressed="false">主题活动</button>
+      </div>
+      <div class="news" id="newsList">
+        <article class="news-item" data-type="设备">
+          <span class="news-meta">2026年12月2日 · 设备维护</span>
+          <h3>一号激光巨幕厅放映机光源例行更换</h3>
+          <p>12月4日09:00至14:00，巨幕厅将进行光源模块的例行更换与亮度校准，期间该厅暂停放映，14:30恢复首场。其他影厅正常营业。</p>
+        </article>
+        <article class="news-item" data-type="排片">
+          <span class="news-meta">2026年12月1日 · 排片调整</span>
+          <h3>五号深夜厅加开零点场，周末延长至凌晨两点</h3>
+          <p>根据近两周深夜场次的上座情况，五号厅自本周五起在周五、周六加开23:50场次，末场散场时间安排在02:00前后，方便夜间观众安排行程。</p>
+        </article>
+        <article class="news-item" data-type="活动">
+          <span class="news-meta">2026年11月29日 · 主题活动</span>
+          <h3>「冬夜长镜头」主题放映季开启报名</h3>
+          <p>本季共十二部影片，每周四晚设映后交流。报名观众可领取实体导览手册与限定票根，名额有限，可在售票台或线上会员中心登记。</p>
+        </article>
+        <article class="news-item" data-type="会员">
+          <span class="news-meta">2026年11月26日 · 会员权益</span>
+          <h3>会员生日月赠饮扩展至全部影厅</h3>
+          <p>生日当月购票的会员，可在吧台如约领取中杯饮品一份，不再限定旗舰影厅。权益需在观影当日核销，每张会员卡每年限一次。</p>
+        </article>
+        <article class="news-item" data-type="设备">
+          <span class="news-meta">2026年11月22日 · 设备维护</span>
+          <h3>二号全景声厅扬声器系统整体调音完成</h3>
+          <p>本轮调音重新测量了厅内四十个测点的声压分布，重点优化后排中频对白的清晰度。观众如对声场有建议，可在散场后向值班经理反馈。</p>
+        </article>
+        <article class="news-item" data-type="排片">
+          <span class="news-meta">2026年11月18日 · 排片调整</span>
+          <h3>亲子厅周末首场提前至09:40</h3>
+          <p>为配合周末家庭观众的作息，三号亲子厅周六、周日首场提前至09:40，并增加一场下午的3D场次，方便不同年龄段的观影安排。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于八海影院的常见疑问</h2>
+        <p>我们把观众最常问到的几个问题整理在这里，若仍有疑问，可在影院大厅服务台咨询。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>八海影院的影厅可以自由选座吗？</summary>
+          <p>可以。购票时在线选座与现场选座使用同一套座位图，未被锁定的座位均可选择。热门场次会在开售时预留部分座位给现场观众，避免线上售罄后现场无票可买的情况。</p>
+        </details>
+        <details>
+          <summary>3D眼镜需要另外付费吗？</summary>
+          <p>不需要。八海影院提供免费3D眼镜租借，入场时在座位扶手下方领取，散场后放回还镜箱。亲子厅另有儿童尺寸眼镜与婴幼儿专用款，由工作人员协助佩戴。</p>
+        </details>
+        <details>
+          <summary>会员折扣和电子券能叠加使用吗？</summary>
+          <p>可以叠加。结算时系统先计算会员折扣，再核销电子券。部分特殊场次，例如包场与主题放映季的交流场，会标注是否参与优惠，购票页面会有明确提示。</p>
+        </details>
+        <details>
+          <summary>可以把外带食品带进影厅吗？</summary>
+          <p>影院吧台售卖的轻食、饮品可带入影厅。外来食品气味较浓或包装响声较大的，建议在厅外食用。为保持座椅整洁，请勿携带带壳类与重油类食物入场。</p>
+        </details>
+        <details>
+          <summary>深夜场散场后如何返回？</summary>
+          <p>末场散场后，前厅东侧出口可直达地面，步行三分钟可达夜间班车点与出租车上客区。停车场在凌晨两点前仍有值班人员，凭当日票根可按优惠标准结算。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footTitle">
+  <div class="wrap">
+    <h2 id="footTitle" style="position:absolute;left:-9999px">八海影院页脚信息</h2>
+    <div class="foot-grid">
+      <div>
+        <h4>八海影院</h4>
+        <p style="color:#a9cdd2;font-size:.9rem">八海影院位于海滨市滨海大道88号海悦广场五层，共设9个影厅、1480个座位，覆盖激光巨幕、杜比全景声、VIP私享与亲子友好等多种观影空间，每日营业至02:00。</p>
+        <div class="social">
+          <button type="button" data-share="微博">分享到微博</button>
+          <button type="button" data-share="朋友圈">分享到朋友圈</button>
+          <button type="button" data-share="小红书">分享到小红书</button>
+        </div>
+      </div>
+      <div>
+        <h4>影厅与放映</h4>
+        <ul>
+          <li><a href="#halls">一号激光巨幕厅</a></li>
+          <li><a href="#halls">二号杜比全景声厅</a></li>
+          <li><a href="#halls">VIP私享影厅</a></li>
+          <li><a href="#business">主题放映季</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影服务</h4>
+        <ul>
+          <li><a href="#guide">入场流程说明</a></li>
+          <li><a href="#guide">停车与夜间交通</a></li>
+          <li><a href="#tickets">会员权益</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与公告</h4>
+        <ul>
+          <li>服务热线：400-800-8821</li>
+          <li>地址：滨海大道88号海悦广场5层</li>
+          <li><a href="#news">放映调整公告</a></li>
+          <li><a href="#news">设备维护信息</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 八海影院 保留所有权利</span>
+      <span>城市夜间观影 · 巨幕与全景声空间</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="infoDialog" aria-labelledby="dlgTitle">
+  <div class="dlg-head">
+    <h3 id="dlgTitle">八海影院 · 影厅信息</h3>
+    <button class="dlg-close" type="button" id="dlgClose" aria-label="关闭弹窗">×</button>
+  </div>
+  <div class="dlg-body" id="dlgBody"></div>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰ 菜单';
+      }
+    });
+  });
+
+  /* 影厅筛选 + 搜索 */
+  var hallGrid=document.getElementById('hallGrid');
+  var halls=Array.prototype.slice.call(hallGrid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var searchInput=document.getElementById('hallSearch');
+  var resultNote=document.getElementById('resultNote');
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+
+  function applyHallFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    halls.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=card.textContent.toLowerCase();
+      var matchTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchKw=(kw==='')||text.indexOf(kw)>-1||tags.toLowerCase().indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      card.style.display=show?'':'none';
+      if(show){shown++;}
+    });
+    resultNote.textContent='当前显示 '+shown+' 个八海影院影厅'+(activeFilter==='all'?'':'，筛选：'+activeFilter);
+    noResult.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      chips.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeFilter=btn.getAttribute('data-filter');
+      applyHallFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyHallFilter);
+  applyHallFilter();
+
+  /* 资讯标签筛选 */
+  var newsChips=Array.prototype.slice.call(document.querySelectorAll('.chip[data-news]'));
+  var newsItems=Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  newsChips.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      newsChips.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      var type=btn.getAttribute('data-news');
+      newsItems.forEach(function(item){
+        var show=(type==='all')||item.getAttribute('data-type')===type;
+        item.style.display=show?'':'none';
+      });
+    });
+  });
+
+  /* 点赞状态与数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var span=btn.querySelector('span');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent=base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        span.textContent=base+1;
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('八海影院页面链接已复制');
+        }).catch(function(){
+          toast('已尝试复制，请手动保存浏览器地址');
+        });
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');toast('八海影院页面链接已复制');}
+        catch(e){toast('请手动复制浏览器地址');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 分享提示 */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var name=btn.getAttribute('data-share');
+      toast('已生成分享文案，可粘贴到'+name+'发布');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 影厅信息弹窗：为每个影厅卡片补充快捷信息 */
+  var dialog=document.getElementById('infoDialog');
+  var dlgBody=document.getElementById('dlgBody');
+  document.getElementById('dlgClose').addEventListener('click',function(){dialog.close();});
+  dialog.addEventListener('click',function(e){
+    if(e.target===dialog){dialog.close();}
+  });
+  halls.forEach(function(card){
+    var tagEl=card.querySelector('.tag');
+    var titleEl=card.querySelector('h3');
+    if(!tagEl||!titleEl) return;
+    card.addEventListener('dblclick',function(){
+      dlgBody.innerHTML='<p><strong>'+tagEl.textContent+'</strong> 是八海影院的主打影厅之一，具体排期以当日大厅公告与线上购票页为准。</p>'
+        +'<p>'+titleEl.textContent+'。我们建议提前二十分钟到达，选座、取餐与入场可一次完成。</p>'
+        +'<p>如需包场或团体观影，请到前台服务台咨询预约方案。</p>';
+      if(typeof dialog.showModal==='function'){dialog.showModal();}
+      else{dialog.setAttribute('open','');}
+    });
+  });
+})();
+</script>
+</body>
+          </html>
